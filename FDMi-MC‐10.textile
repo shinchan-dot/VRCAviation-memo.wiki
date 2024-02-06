@@ -98,3 +98,8 @@ ILSを指定してLANDボタンを押すと自動的に着陸する。
 ヨークをグリップして親指スティック押し込みでオートパイロットが解除される。
 
 ----
+■■参考資料
+"Microsoft Flight Simulator X のDC-10 (Steam)":https://store.steampowered.com/app/556222/FSX_Steam_Edition_McDonnell_Douglas_DC10/?l=japanese
+「マニュアルを見る」のリンク先にマニュアルがある。英語だし実機ではなくシムのものだけど。
+
+----
