@@ -40,12 +40,14 @@
 射程は6nm。
 
 ■ACE
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/82036400/8b0151d9-3486-4cee-8d6e-c1bbc54c7a36!
 緑の円のやつ。
 他機の位置と向きが分かる。
 シンボルタップで高度と速度も。
 40nmに合わせると小さい円が20nm、大きい円が40nm、前方の弧が60nm。
 
 ■NWR
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/82036400/f42ee034-a6bf-465e-9de3-a628f4e3021a!
 白の円のやつ。
 黄色が自分をFOX1ロックしている敵機、赤がFOX1ミサイル。
 分かるのは方向だけで、距離は表されない。
