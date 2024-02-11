@@ -36,7 +36,7 @@ Saccのようなダイヤルメニューは無い。スイッチ類を直接グ�
 
 ----
 ■■航法装置
-
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/82036400/8a741fb0-a372-4aa0-8a8c-d901a0b78edf!
 ■NAV (Navigation)
 窓の下にある赤い数字。
 航法装置の周波数を指定する。
