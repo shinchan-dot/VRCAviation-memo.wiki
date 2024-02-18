@@ -118,5 +118,6 @@ APレバーをCWSにすると、姿勢を安定させる機能（≒オートト
 ■■参考資料
 "Microsoft Flight Simulator X のDC-10 (Steam)":https://store.steampowered.com/app/556222/FSX_Steam_Edition_McDonnell_Douglas_DC10/?l=japanese
 「マニュアルを見る」のリンク先にマニュアルがある。英語だし実機ではなくシムのものだけど。
-
+"TO 1C-10(K)A-1":https://aviationarchives.blogspot.com/2017/01/kc-10a-flight-manual.html?m=1
+機体制作時に参考にした資料です。3000pくらいあるので参考にならないかも。 by ぎょくて(ワールド製作者)
 ----
