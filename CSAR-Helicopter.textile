@@ -181,10 +181,15 @@ Headingの部分は日本語で「方位」と言っても良い。
 今後のCSARイベントでは、FPH-1という新型機を使うことが予定されている。
 このヘリは現実のSB>1 Defiantをモデルにしている。
 
-!https://github.com/shinchan-dot/VRCAviation-memo/assets/124151153/ed432936-cbe4-4e68-bf95-bece6b1a3472!
-!https://github.com/shinchan-dot/VRCAviation-memo/assets/124151153/9f0638c2-47bf-4398-b4a3-415e0d04c39f!
 
-■左ダイヤル
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/124151153/63d27ea9-1db3-4819-ac1d-c6033453ef14!
+HUDには気圧高度計（海面からの高さ）とは別にレーダー高度計（地面からの高さ）が表示される。
+この写真はIGEホバリング時のもの。SH-1よりパワーがある。
+
+■ダイヤルファンクション
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/124151153/9dc05b99-3a51-40c8-98c9-3119b576cfed!
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/124151153/21a32ed9-c8a5-483a-8cc3-7a2ff6955d1f!
+
 ThrustVector
 BLADE TILTE と同じ
 
@@ -192,15 +197,30 @@ Brake
 ブレーキがかかる。
 飛行中もかかる。
 
-HOOK
+HOIST
 SH-2のフックと同じ。
+ホイストは機体の真ん中にある。
 
-■右ダイヤル
 3DThrust Assist
 テスパにあるS-GRVR（左手に矢印が出るやつ）と同じ操作方法になる。
 
 Rotor Stop
-速度がめっちゃ遅くなる。左手のブレーキよりも強力。
+速度がめっちゃ遅くなる。トグル式。
+ホバリング位置を調整するときはこれをONにするとやりやすい。
 
 GEAR
 これで車輪をしまうとより速く飛べる。
+
+■MFD(Multi Function Display)
+正面下部のディスプレイ。
+周囲を囲むまるいボタンを指で押して操作する。
+
+RDR
+データリンクとレーダー警報。
+
+PLANE UTILS
+機体の状況表示。
+
+CAMERA
+ホイストカメラとランディングカメラ。
+ランディングカメラは、コックピットから計器盤を透かして地面を見る感じで写る。
