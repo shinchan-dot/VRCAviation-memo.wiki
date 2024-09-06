@@ -260,4 +260,4 @@ CAMERA
 ・ギヤダウン
 ・ヘリパッドの白いマーキングの焦点はコクピットではなくローターマスト付近。パイロット席は赤い破線付近。
 ・任務完了を報告
-!https://github.com/user-attachments/assets/d86d88dc-5c2f-476c-8aa8-552482dc68c8
+!https://github.com/user-attachments/assets/d86d88dc-5c2f-476c-8aa8-552482dc68c8!
