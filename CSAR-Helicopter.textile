@@ -56,7 +56,7 @@ VRC内ではQuickMenu(パイメニュー）の「Options(上)→Config(左下)�
 位置調整や設定は,Unityでアバター改変する時に使用する"VRC Avatar Descriptor"中段にある「Colliders」から設定可能。詳細はアバター改変専門の記事を参照の事。
 
 ■レーダー警報受信機"RWR" (製品名YM/NWR）
-!https://github.com/shinchan-dot/VRCAviation-memo/assets/82036400/f42ee034-a6bf-465e-9de3-a628f4e3021a!
+!https://github.com/shinchan-dot/VRCAviation-memo/assets/82036400/f42
 白の円のやつ。
 黄色が自分をFOX1ロックしている敵機、赤がFOX1ミサイルを自分に向けて発射した敵機。
 分かるのは方向だけで、距離は表されない。
@@ -260,3 +260,5 @@ CAMERA
 ・ギヤダウン
 ・ヘリパッドの白いマーキングの焦点はコクピットではなくローターマスト付近。パイロット席は赤い破線付近。
 ・任務完了を報告
+![VRChat_2024-09-06_23-06-44 805_1920x1080](https://github.com/user-attachments/assets/d86d88dc-5c2f-476c-8aa8-552482dc68c8)
+ee034-a6bf-465e-9de3-a628f4e3021a!
