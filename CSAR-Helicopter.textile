@@ -260,5 +260,4 @@ CAMERA
 ・ギヤダウン
 ・ヘリパッドの白いマーキングの焦点はコクピットではなくローターマスト付近。パイロット席は赤い破線付近。
 ・任務完了を報告
-![VRChat_2024-09-06_23-06-44 805_1920x1080](https://github.com/user-attachments/assets/d86d88dc-5c2f-476c-8aa8-552482dc68c8)
-ee034-a6bf-465e-9de3-a628f4e3021a!
+!https://github.com/user-attachments/assets/d86d88dc-5c2f-476c-8aa8-552482dc68c8
